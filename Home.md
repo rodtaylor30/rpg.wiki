@@ -1,4 +1,4 @@
-[[rpg/TheBetrayers.jpg]]
+![Bla]( rpg/TheBetrayers.jpg )
 +-+-+-+-+-+-+-+-+-+-+
 |         |         |
 + + +-+-+ +-+-+-+ + +
